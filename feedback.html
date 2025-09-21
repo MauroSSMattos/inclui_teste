@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pesquisa de Satisfação</title>
+  <link rel="stylesheet" href="feedback.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pesquisa de Satisfação</h1>
+
+    <form id="pesquisaForm">
+
+      <div class="pergunta">
+        <p>1. Como você avalia a clareza do conteúdo apresentado?</p>
+        <div class="opcoes">
+          <label><input type="radio" name="pergunta1" value="Muito Ruim" required /> Muito Ruim</label>
+          <label><input type="radio" name="pergunta1" value="Ruim" /> Ruim</label>
+          <label><input type="radio" name="pergunta1" value="Regular" /> Regular</label>
+          <label><input type="radio" name="pergunta1" value="Bom" /> Bom</label>
+          <label><input type="radio" name="pergunta1" value="Ótimo" /> Ótimo</label>
+        </div>
+      </div>
+
+      <div class="pergunta">
+        <p>2. O conteúdo atendeu às suas expectativas?</p>
+        <div class="opcoes">
+          <label><input type="radio" name="pergunta2" value="Muito Ruim" required /> Muito Ruim</label>
+          <label><input type="radio" name="pergunta2" value="Ruim" /> Ruim</label>
+          <label><input type="radio" name="pergunta2" value="Regular" /> Regular</label>
+          <label><input type="radio" name="pergunta2" value="Bom" /> Bom</label>
+          <label><input type="radio" name="pergunta2" value="Ótimo" /> Ótimo</label>
+        </div>
+      </div>
+
+      <div class="pergunta">
+        <p>3. Como você avalia a aplicabilidade do conteúdo na prática?</p>
+        <div class="opcoes">
+          <label><input type="radio" name="pergunta3" value="Muito Ruim" required /> Muito Ruim</label>
+          <label><input type="radio" name="pergunta3" value="Ruim" /> Ruim</label>
+          <label><input type="radio" name="pergunta3" value="Regular" /> Regular</label>
+          <label><input type="radio" name="pergunta3" value="Bom" /> Bom</label>
+          <label><input type="radio" name="pergunta3" value="Ótimo" /> Ótimo</label>
+        </div>
+      </div>
+
+      <button type="submit" class="botao">Enviar</button>
+    </form>
+
+    <div class="mensagem-sucesso" id="mensagemSucesso">
+      Obrigado! Sua resposta foi enviada com sucesso.
+    </div>
+
+    <div class="voltar" id="voltarBtn">
+      <button onclick="window.location.href='aprendizagens.html'">Voltar para Aprendizagens</button>
+    </div>
+  </div>
+
+  <script src="feedback.js"></script>
+</body>
+</html>

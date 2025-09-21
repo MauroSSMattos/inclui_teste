@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0b3d0b; /* Fundo verde escuro */
+  margin: 0;
+  padding: 20px;
+  color: #fff;
+
+  /* Centralização usando Flexbox */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* altura da viewport */
+  flex-direction: column;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background-color: #ffffff;
+  color: #333;
+  border: 10px solid #2ecc71; /* Borda verde clara */
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #2e7d32;
+  font-size: 60px;
+}
+
+.pergunta {
+  margin-bottom: 40px;
+}
+
+.pergunta p {
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 28px; /* Aumentado */
+}
+
+.opcoes label {
+  margin-right: 30px;
+  display: inline-block;
+  margin-top: 5px;
+  cursor: pointer;
+  font-size: 24px; /* <-- AQUI: aumenta o tamanho do texto */
+}
+
+.opcoes input[type="radio"] {
+  width: 18px;        /* Largura maior */
+  height:18px;       /* Altura maior */
+  margin-right: 07px; /* Espaçamento entre o botão e o texto */
+  transform: scale(1.3); /* Alternativa: escala visual */
+  accent-color: #2ecc71; /* Cor personalizada (moderno e bonito) */
+  cursor: pointer;
+  
+}
+
+
+.botao {
+  display: block;
+  width: 100%;
+  background: #2ecc71;
+  color: black;
+  border: none;
+  padding: 15px;
+  font-size: 30px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: 100px;
+  transition: background 0.3s ease;
+}
+
+.botao:hover {
+  background: #27ae60;
+}
+
+.mensagem-sucesso {
+  display: none;
+  text-align: center;
+  background: #d4edda;
+  color: #155724;
+  border: 2px solid #c3e6cb;
+  padding: 20px;
+  margin-top: 5px;
+  border-radius: 20px;
+  font-size: 35px;
+}
+
+.voltar {
+  margin-top: 100px;
+  display: none;
+  text-align: center;
+}
+
+.voltar button {
+  background-color: #2ecc71;
+  color: black;
+  padding: 12px 20px;
+  font-size: 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.voltar button:hover {
+  background-color: #2980b9;
+}
+
+@media (max-width: 600px) {
+  .opcoes label {
+    display: block;
+    margin-bottom: 5px;
+  }
+}

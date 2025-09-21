@@ -1,0 +1,97 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Evita barra de rolagem */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Container principal */
+.container {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* Título com border radius */
+.titulo {
+  font-size: 3.5em;
+  background-color: #b38f00; /* amarelo escuro */
+  color: white;
+  padding: 10px;
+  border-radius: 100px;
+  margin-bottom: 25px;
+}
+
+/* Subtítulo */
+.subtitulo {
+  font-size: 2.8em;
+  color: #ccaa00; /* amarelo médio */
+  margin-bottom: 25px;
+}
+
+/* Lista com marcadores e texto maiúsculo */
+.lista {
+  list-style-type: disc;
+  padding-left: 30px;
+  text-align: left;
+}
+
+.lista li {
+  font-size: 2.0em;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* Links nos itens da lista */
+.lista a {
+  text-decoration: none;
+  color: #b38f00; /* amarelo escuro */
+  display: inline-block;
+  transition: color 0.3s ease, transform 0.3s ease;
+  font-weight: bold;
+}
+
+/* Cor ao passar o mouse */
+.lista a:hover {
+  color: #ffcc00; /* amarelo claro vibrante */
+  transform: translateX(5px);
+}
+
+/* Botão Voltar (Amarelo) */
+.botao-voltar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1.2em;
+  color: white;
+  background-color: #b38f00; /* amarelo escuro */
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-weight: bold;
+}
+
+.botao-voltar:hover {
+  background-color: #ffcc00; /* amarelo claro no hover */
+  color: black;
+  transform: scale(1.05);
+}

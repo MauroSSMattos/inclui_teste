@@ -1,0 +1,185 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* HEADER */
+header {
+  background-color: #014421;
+  color: white;
+  padding: 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 4.5em;
+  letter-spacing: 10px;
+}
+
+/* MENU HAMBURGUER */
+.menu-toggle {
+  font-size: 3.8em;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* MENU LATERAL */
+nav {
+  background-color: #026432;
+  position: fixed;
+  top: 0;
+  right: -250px; /* Inicialmente o menu está fora da tela, à direita */
+  width: 250px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.7s ease-in-out; /* Transição suave */
+}
+
+nav.open {
+  right: 0; /* Quando o menu for aberto, ele se move para a tela */
+}
+
+.menu-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 2em;
+  cursor: pointer;
+}
+
+nav ul {
+  list-style: none;
+  padding: 20px;
+}
+
+nav ul li a {
+  display: block;
+  padding: 30px 20px;
+  color: greenyellow; /* Cor verde padrão */
+  text-decoration: none; /* Remove o sublinhado */
+  border-bottom: 10px solid #015f2e;
+  font-size: 35px;
+  border-radius: 30px;
+}
+
+/* Mudando a cor do link ao passar o mouse (hover) */
+nav ul li a:hover {
+  background-color:  #28a745;; /* Cor verde mais intensa ao passar o mouse */
+  color: #fff; /* Cor do texto no hover (branco) */
+  text-decoration: none; /* Garante que o link não tenha sublinhado quando passar o mouse */
+}
+
+/* Remover sublinhado de todos os links (em qualquer lugar da página) */
+a {
+  text-decoration: none; /* Remove o sublinhado de todos os links */
+  color: #28a745; /* Cor verde padrão para todos os links */
+  color:  #014421;
+}
+
+/* Mudando a cor ao passar o mouse (hover) */
+a:hover {
+  color: #038443; /* Cor verde mais intensa ao passar o mouse */
+  text-decoration: none; /* Garante que o link não tenha sublinhado quando passar o mouse */
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.subtitulo {
+  font-size: 5.2em;
+  margin-bottom: 100px;
+  font-weight: bold;
+  color: #014421;
+}
+
+/* ÁREAS */
+.areas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.area {
+  background-color: #ffffff;
+  color: #014421;
+  padding: 20px;
+  width: 300px;
+  height: 100px;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  text-align: center;
+  transition: 1.0s ease;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.area:hover {
+  background-color: #e6ffe6;
+  transform: scale(1.20);
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  .areas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .area {
+    width: 80%;
+  }
+}
+
+/* Cores específicas para cada área */
+
+/* CIÊNCIAS EXATAS - Verde */
+.area.exatas {
+  background-color: rgb(114, 244, 114); /* verde claro */
+  color: #014421;
+  border: 8px solid #014421;
+}
+
+/* CIÊNCIAS DA NATUREZA - Vermelho */
+.area.natureza {
+  background-color: red; /* vermelho claro */
+  color: #990000;
+  border: 8px solid #990000;
+}
+
+/* LINGUAGENS - Amarelo */
+.area.linguagens {
+  background-color: yellow; /* amarelo claro */
+  color: #b38f00;
+  border: 8px solid #b38f00;
+}
+
+/* CIÊNCIAS HUMANAS - Azul */
+.area.humanas {
+  background-color: #5e9af3; /* azul claro */
+  color: #003366;
+  border: 8px solid #003366;
+}

@@ -1,0 +1,117 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #014421; /* Verde escuro */
+  margin: 0;
+  padding: 0;
+  color: white;
+  height: 100vh; /* Garante que o body ocupe 100% da altura da tela */
+  overflow: hidden; /* Remove a barra de rolagem */
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container {
+  background: transparent;
+  padding: 30px 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.incluir-verde {
+  color: #00ff00;
+  font-size: 3.5em;
+  font-weight: bold;
+  margin-bottom: 0.3em;
+  text-transform: uppercase;
+}
+
+.subtitulo h2 {
+  font-size: 1.7em;
+  font-weight: normal;
+  margin: 0.5em 0 0.2em 0;
+  color: white;
+}
+
+.subtitulo .projeto {
+  font-size: 1.6em;
+  color: white;
+  margin: 0;
+}
+
+.container h3, .container h4 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  color: #32CD32;
+  font-size: 1.7em;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background-color: #0b7c3e;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #096b35;
+}
+
+#mensagem {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 10px;
+  }
+
+  input, button {
+    font-size: 14px;
+  }
+
+  .incluir-verde {
+    font-size: 1.8em;
+  }
+
+  .subtitulo h2 {
+    font-size: 1em;
+  }
+
+  .subtitulo .projeto {
+    font-size: 0.9em;
+  }
+}

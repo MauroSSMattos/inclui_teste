@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inclui Mais - Áreas de Aprendizado</title>
+  <link rel="stylesheet" href="aprendizagens.css">
+</head>
+<body>
+
+  <header>
+    <h1>INCLUI +</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Menu deslizando da direita -->
+  <nav id="mobileMenu">
+    <div class="menu-header">
+      <button class="close-btn" onclick="toggleMenu()">X</button>
+    </div>
+    <ul>
+      <li><a href="ajuda.html">Ajuda</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="somos.html">Quem somos</a></li>
+      
+    </ul>
+  </nav>
+
+  <main>
+    <p class="subtitulo">Áreas de Aprendizados</p>
+
+    <section class="areas">
+  <div class="area exatas"><a href="exatas.html">Ciências Exatas</a></div>
+  <div class="area natureza"><a href="natureza.html">Ciências da Natureza</a></div>
+  <div class="area linguagens"><a href="linguagens.html">Linguagens</a></div>
+  <div class="area humanas"><a href="humanas.html">Ciências Humanas</a></div>
+</section>
+
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("mobileMenu");
+      menu.classList.toggle("open");
+    }
+
+    // Fechar o menu se clicar fora dele
+    document.addEventListener('click', function(event) {
+      const menu = document.getElementById('mobileMenu');
+      const menuToggle = document.querySelector('.menu-toggle');
+      if (!menu.contains(event.target) && !menuToggle.contains(event.target) && menu.classList.contains('open')) {
+        menu.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* Reset e fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffe6f0; /* rosa claro de fundo */
+  color: #333;
+  line-height: 1.8;
+  padding: 20px;
+  font-size: 25px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Títulos */
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #ad1457; /* magenta escuro */
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+  color: #c2185b; /* rosa escuro */
+  margin-top: 20px;
+  font-size: 3rem;
+}
+
+h3 {
+  margin-top: 15px;
+  color: #e91e63; /* rosa vibrante */
+  font-size: 2rem;
+}
+
+/* Parágrafos e listas */
+.intro {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+ul li {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+}
+
+/* Cartões de conteúdo */
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1s ease;
+  border-left: 10px solid  #ee9cb7;;
+}
+
+/* Botão de voltar */
+.voltar {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.voltar button {
+  background-color: #e91e63; /* rosa forte */
+  color: white;
+  border: 2px solid #ad1457; /* borda rosa escura */
+  padding: 14px 30px;
+  font-size: 1.3rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.voltar button:hover {
+  background-color: #ad1457;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+.slide-in {
+  animation: fadeInUp 1s ease-in;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  .card, .intro {
+    padding: 15px;
+    font-size: 1.1rem;
+  }
+
+  .voltar button {
+    width: 100%;
+    font-size: 1.1rem;
+  }
+}
